@@ -4,6 +4,8 @@ lang: en
 permalink: /en/
 ---
 
+# Drum Scores Privacy Policy
+
 *Last updated: December 9, 2026.* · [Version française](./)
 
 Drum Scores is an app for writing, playing, and sharing drum scores. It is designed to work

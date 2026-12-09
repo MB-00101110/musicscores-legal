@@ -3,6 +3,8 @@ title: Politique de confidentialité de Drum Scores
 lang: fr
 ---
 
+# Politique de confidentialité de Drum Scores
+
 *Dernière mise à jour : 9 décembre 2026.* · [English version](en)
 
 Drum Scores est une app pour écrire, lire et partager des partitions de batterie. Elle est conçue
