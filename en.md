@@ -62,8 +62,8 @@ The app does not collect personal data, whatever the age of the person using it.
 ## Your rights
 
 You can delete your scores in the app, and your iCloud data in your device's iCloud settings. To
-have handwriting samples you sent removed, or for any question, open a request on
-[the contact page](https://github.com/MB-00101110/musicscores-legal/issues).
+have handwriting samples you sent removed, or for any question, write to
+[mbaruch@me.com](mailto:mbaruch@me.com).
 
 ## Changes
 

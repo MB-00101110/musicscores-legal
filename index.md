@@ -63,7 +63,7 @@ L'app ne collecte pas de données personnelles, quel que soit l'âge de la perso
 
 Vous pouvez supprimer vos partitions dans l'app, et vos données iCloud dans les réglages iCloud
 de l'appareil. Pour faire retirer des exemples d'écriture envoyés, ou pour toute question,
-ouvrez une demande sur [la page de contact](https://github.com/MB-00101110/musicscores-legal/issues).
+écrivez à [mbaruch@me.com](mailto:mbaruch@me.com).
 
 ## Modifications
 
