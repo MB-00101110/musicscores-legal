@@ -6,7 +6,7 @@ permalink: /en/
 
 # Drum Scores Privacy Policy
 
-*Last updated: December 9, 2026.* · [Version française](./)
+*Last updated: December 18, 2026.* · [Version française](./) · [Support](../support/)
 
 Drum Scores is an app for writing, playing, and sharing drum scores. It is designed to work
 without an account and without collecting personal data.
@@ -14,15 +14,17 @@ without an account and without collecting personal data.
 ## In short
 
 - No account to create, no ads, no tracking, no third-party analytics.
-- Your scores stay on your device and, if you turn it on, in **your** iCloud.
+- Your scores stay on your device and in **your** iCloud. Sync is on by default and can be turned
+  off in the app settings.
 - Purchases go through the App Store: we never see your name or payment method.
 - Nothing is sent to the developer unless you choose to send it.
 
 ## Your scores
 
-Scores, their versions, and your settings are stored on your device. If iCloud sync is on, they
-are also kept in your private iCloud storage, run by Apple, so you can find them on your other
-devices. The developer has no access to it.
+Scores, their versions, and your settings are stored on your device. When iCloud is available,
+your scores sync by default through your private iCloud storage, run by Apple, so you can find them
+on your other devices. You can turn sync off in the app settings. Saved versions and edit history
+stay on your device. The developer has no access to your scores.
 
 If you share a score with other people, it goes through Apple's iCloud sharing: the people you
 invite see the score, your iCloud account name as Apple shows it, and who added which notes. You
@@ -35,18 +37,16 @@ and is not sent anywhere.
 
 ## Your handwriting
 
-Handwriting recognition runs on your device. Calibration keeps samples of your strokes on your
-device to adapt to your hand.
+Handwriting recognition runs on your device. Calibration keeps samples of your strokes to adapt to
+your hand: on your device and, if iCloud sync is on, in your private iCloud storage, for your other
+devices. The developer has no access to them, and the app does not send any to the developer.
 
-You can choose to **send these samples** to the developer to improve recognition. This is
-optional, off by default, and can be turned off in Settings. Samples you send contain strokes of
-music symbols and a random identifier that is not linked to your name, your account, or your
-device. They are kept in the developer's iCloud (CloudKit) database and are used only to improve
-recognition.
+Test versions distributed before release offered, as an explicit choice, to send these samples to
+the developer. If you did so during a test, you can ask for their removal at the address below.
 
 ## Purchases and subscription
 
-Music Scores Pass (subscription or lifetime purchase) is sold by the App Store. Apple processes
+Drum Scores Pass (subscription or lifetime purchase) is sold by the App Store. Apple processes
 the payment; the app only receives proof that a purchase is currently valid, in order to unlock
 the matching features. You manage and cancel your subscription in your Apple Account settings.
 
@@ -61,8 +61,8 @@ The app does not collect personal data, whatever the age of the person using it.
 
 ## Your rights
 
-You can delete your scores in the app, and your iCloud data in your device's iCloud settings. To
-have handwriting samples you sent removed, or for any question, write to
+You can delete your scores in the app, and your iCloud data in your device's iCloud settings. For
+any question, write to
 [mbaruch@me.com](mailto:mbaruch@me.com).
 
 ## Changes

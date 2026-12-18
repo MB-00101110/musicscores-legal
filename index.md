@@ -5,7 +5,7 @@ lang: fr
 
 # Politique de confidentialité de Drum Scores
 
-*Dernière mise à jour : 9 décembre 2026.* · [English version](en)
+*Dernière mise à jour : 18 décembre 2026.* · [English version](en) · [Assistance](assistance/)
 
 Drum Scores est une app pour écrire, lire et partager des partitions de batterie. Elle est conçue
 pour fonctionner sans compte et sans collecter de données personnelles.
@@ -13,15 +13,18 @@ pour fonctionner sans compte et sans collecter de données personnelles.
 ## En bref
 
 - Pas de compte à créer, pas de publicité, pas de suivi, aucun outil d'analyse tiers.
-- Vos partitions restent sur votre appareil et, si vous l'activez, dans **votre** iCloud.
+- Vos partitions restent sur votre appareil et dans **votre** iCloud, dont la synchronisation est
+  activée par défaut et se coupe dans les réglages de l'app.
 - Les achats passent par l'App Store : nous ne voyons ni votre nom, ni votre moyen de paiement.
 - Rien n'est envoyé au développeur sans une action de votre part.
 
 ## Vos partitions
 
-Les partitions, leurs versions et vos réglages sont enregistrés sur votre appareil. Si la
-synchronisation iCloud est activée, ils sont aussi gardés dans votre espace iCloud privé, géré
-par Apple, pour être retrouvés sur vos autres appareils. Le développeur n'y a pas accès.
+Les partitions, leurs versions et vos réglages sont enregistrés sur votre appareil. Si iCloud est
+disponible, vos partitions se synchronisent par défaut dans votre espace iCloud privé, géré par
+Apple, pour être retrouvées sur vos autres appareils. Vous pouvez couper cette synchronisation dans
+les réglages de l'app. Les versions gardées et l'historique des modifications restent sur
+l'appareil. Le développeur n'a pas accès à vos partitions.
 
 Si vous partagez une partition avec d'autres personnes, elle passe par le partage iCloud d'Apple :
 les personnes invitées voient la partition, le nom de votre compte iCloud tel qu'Apple le montre,
@@ -35,17 +38,17 @@ analysée sur l'appareil et n'est envoyée nulle part.
 ## Votre écriture
 
 La reconnaissance de l'écriture se fait sur l'appareil. La calibration garde des exemples de vos
-tracés sur l'appareil pour s'adapter à votre main.
+tracés pour s'adapter à votre main : sur l'appareil et, si la synchronisation iCloud est active,
+dans votre espace iCloud privé, pour vos autres appareils. Le développeur n'y a pas accès, et l'app
+ne lui en envoie aucun.
 
-Vous pouvez choisir d'**envoyer ces exemples** au développeur pour améliorer la reconnaissance.
-C'est facultatif, désactivé par défaut, et révocable dans Réglages. Les exemples envoyés
-contiennent des tracés de figures de musique et un identifiant tiré au hasard, sans lien avec
-votre nom, votre compte ou votre appareil. Ils sont gardés dans une base iCloud (CloudKit) du
-développeur et ne servent qu'à améliorer la reconnaissance.
+Les versions d'essai distribuées avant la sortie proposaient, sur choix explicite, d'envoyer ces
+exemples au développeur. Si vous l'avez fait pendant un essai, vous pouvez demander leur retrait à
+l'adresse ci-dessous.
 
 ## Achats et abonnement
 
-Le Music Scores Pass (abonnement ou achat à vie) est vendu par l'App Store. Apple traite le
+Le Drum Scores Pass (abonnement ou achat à vie) est vendu par l'App Store. Apple traite le
 paiement ; l'app reçoit seulement la preuve qu'un achat est en cours de validité, pour ouvrir les
 fonctions correspondantes. La gestion et l'annulation de l'abonnement se font dans les réglages
 de votre compte Apple.
@@ -62,8 +65,7 @@ L'app ne collecte pas de données personnelles, quel que soit l'âge de la perso
 ## Vos droits
 
 Vous pouvez supprimer vos partitions dans l'app, et vos données iCloud dans les réglages iCloud
-de l'appareil. Pour faire retirer des exemples d'écriture envoyés, ou pour toute question,
-écrivez à [mbaruch@me.com](mailto:mbaruch@me.com).
+de l'appareil. Pour toute question, écrivez à [mbaruch@me.com](mailto:mbaruch@me.com).
 
 ## Modifications
 
