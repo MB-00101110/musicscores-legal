@@ -6,7 +6,7 @@ permalink: /en/
 
 # Drum Scores Privacy Policy
 
-*Last updated: December 18, 2026.* · [Version française](./) · [Support](../support/)
+*Last updated: December 20, 2026.* · [Version française](./) · [Support](../support/)
 
 Drum Scores is an app for writing, playing, and sharing drum scores. It is designed to work
 without an account and without collecting personal data.
@@ -26,6 +26,9 @@ your scores sync by default through your private iCloud storage, run by Apple, s
 on your other devices. You can turn sync off in the app settings. Saved versions and edit history
 stay on your device. The developer has no access to your scores.
 
+If the device switches to a different iCloud account, nothing is sent to that account and nothing
+is received from it until you choose what to do with your scores.
+
 If you share a score with other people, it goes through Apple's iCloud sharing: the people you
 invite see the score, your iCloud account name as Apple shows it, and who added which notes. You
 can stop sharing at any time.
@@ -37,9 +40,13 @@ and is not sent anywhere.
 
 ## Your handwriting
 
-Handwriting recognition runs on your device. Calibration keeps samples of your strokes to adapt to
-your hand: on your device and, if iCloud sync is on, in your private iCloud storage, for your other
-devices. The developer has no access to them, and the app does not send any to the developer.
+Handwriting recognition runs on your device. Calibration keeps samples of your strokes, on this
+device only, and derives from them shapes and settings adapted to your hand. If iCloud sync is on,
+those shapes and settings follow your private iCloud to your other devices. The developer has no
+access to them, and the app sends the developer nothing.
+
+You can export a file with your samples and learned shapes, with no name or device, and send it to
+whoever you like. Nothing is sent on its own.
 
 Test versions distributed before release offered, as an explicit choice, to send these samples to
 the developer. If you did so during a test, you can ask for their removal at the address below.
