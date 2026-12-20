@@ -5,10 +5,10 @@ lang: fr
 
 # Politique de confidentialité de Drum Scores
 
-*Dernière mise à jour : 20 décembre 2026.* · [English version](en) · [Assistance](assistance/)
+*Dernière mise à jour : 21 décembre 2026.* · [English version](en) · [Assistance](assistance/)
 
 Drum Scores est une app pour écrire, lire et partager des partitions de batterie. Elle est conçue
-pour fonctionner sans compte et sans collecter de données personnelles.
+pour fonctionner sans compte et ne collecte rien sans votre accord explicite.
 
 ## En bref
 
@@ -16,7 +16,7 @@ pour fonctionner sans compte et sans collecter de données personnelles.
 - Vos partitions restent sur votre appareil et dans **votre** iCloud, dont la synchronisation est
   activée par défaut et se coupe dans les réglages de l'app.
 - Les achats passent par l'App Store : nous ne voyons ni votre nom, ni votre moyen de paiement.
-- Rien n'est envoyé au développeur sans une action de votre part.
+- Rien n'est envoyé au développeur sans votre accord : l'envoi de vos exemples d'écriture est facultatif, désactivé par défaut, et se retire à tout moment.
 
 ## Vos partitions
 
@@ -41,11 +41,34 @@ analysée sur l'appareil et n'est envoyée nulle part.
 ## Votre écriture
 
 La reconnaissance de l'écriture se fait sur l'appareil. La calibration garde des exemples de vos
-tracés, sur cet appareil seulement, et en tire des formes et des réglages adaptés à votre main. Si
-la synchronisation iCloud est active, ces formes et ces réglages suivent votre iCloud privé, pour
-vos autres appareils. Le développeur n'y a pas accès, et l'app ne lui envoie rien.
+tracés sur cet appareil et en tire des formes et des réglages adaptés à votre main. Si la
+synchronisation iCloud est active, ces formes et ces réglages suivent votre iCloud privé, pour vos
+autres appareils ; les exemples, eux, restent sur l'appareil.
 
-Vous pouvez exporter un fichier de vos exemples et des formes apprises, sans nom ni appareil, et
+**Envoi facultatif au développeur.** Dans Réglages › Mon écriture, vous pouvez choisir de partager
+vos exemples pour améliorer la reconnaissance de l'écriture. Ce réglage est désactivé tant que vous
+ne l'avez pas activé, après une alerte qui détaille ce qui part. Une fois activé, l'app envoie les
+nouveaux exemples au lancement et à chaque retour dans l'app, par iCloud, dans la base de données
+publique de l'app : seuls le compte qui les a envoyés et le développeur peuvent les lire.
+
+- **Ce qui part** : les points de chaque trait (position, pression, durée écoulée depuis le début de
+  l'exemple), la figure demandée, le jour de l'écriture, la convention de notation choisie, ainsi que
+  les formes et réglages appris sur l'appareil.
+- **Ce qui ne part pas** : aucun nom, pseudo, nom d'appareil, adresse e-mail, heure précise ni
+  partition.
+- **Ce qu'iCloud ajoute** : un identifiant de compte propre à l'app, qui ne donne ni votre nom ni votre
+  adresse e-mail, et les dates de création des enregistrements. Le développeur peut s'en servir pour
+  regrouper les envois d'un même compte, jamais pour vous identifier.
+- **À quoi ça sert** : uniquement à améliorer la reconnaissance de l'écriture dans l'app. Ces données ne
+  sont ni vendues, ni partagées avec des tiers, ni utilisées pour vous suivre.
+
+Vous retirez votre accord à tout moment dans le même réglage : vos exemples envoyés sont alors retirés
+(un retrait interrompu, hors ligne ou sous un autre compte iCloud reprend dès que possible).
+« Réinitialiser » fait de même. Si vous supprimez l'app sans avoir retiré l'accord, rouvrez-la une
+fois après l'avoir réinstallée : le retrait se fait au lancement. Si le compte iCloud de l'appareil
+change, l'envoi s'arrête et se redonne avec le nouveau compte.
+
+Vous pouvez aussi exporter un fichier de vos exemples et des formes apprises, sans nom ni appareil, et
 l'envoyer à qui vous voulez. Rien ne part tout seul.
 
 Les versions d'essai distribuées avant la sortie proposaient, sur choix explicite, d'envoyer ces
@@ -66,12 +89,12 @@ Ils ne sont transmis que si vous choisissez de partager un rapport.
 
 ## Enfants
 
-L'app ne collecte pas de données personnelles, quel que soit l'âge de la personne qui l'utilise.
+L'app ne collecte rien sans accord, quel que soit l'âge de la personne qui l'utilise. L'envoi des exemples d'écriture est facultatif et désactivé par défaut : un parent peut le laisser désactivé.
 
 ## Vos droits
 
-Vous pouvez supprimer vos partitions dans l'app, et vos données iCloud dans les réglages iCloud
-de l'appareil. Pour toute question, écrivez à [mbaruch@me.com](mailto:mbaruch@me.com).
+Vous pouvez supprimer vos partitions dans l'app, retirer vos exemples envoyés en retirant l'accord de
+partage, et supprimer vos données iCloud dans les réglages iCloud de l'appareil. Pour toute question, écrivez à [mbaruch@me.com](mailto:mbaruch@me.com).
 
 ## Modifications
 

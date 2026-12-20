@@ -58,5 +58,5 @@ Purchases are handled by Apple: make the request at
 
 ## Privacy
 
-The app collects no data. Details are in the
+The app collects nothing without your consent: sending your handwriting samples is optional and off by default. Details are in the
 [privacy policy](https://mb-00101110.github.io/musicscores-legal/en/).

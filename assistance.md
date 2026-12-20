@@ -60,5 +60,5 @@ Les achats sont gérés par Apple : faites la demande sur
 
 ## Vie privée
 
-L'app ne collecte aucune donnée. Le détail est dans la
+L'app ne collecte rien sans votre accord : l'envoi de vos exemples d'écriture est facultatif et désactivé par défaut. Le détail est dans la
 [politique de confidentialité](https://mb-00101110.github.io/musicscores-legal/).
