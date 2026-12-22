@@ -6,18 +6,18 @@ permalink: /en/
 
 # Drum Scores Privacy Policy
 
-*Last updated: December 21, 2026.* · [Version française](./) · [Support](../support/)
+*Last updated: December 22, 2026.* · [Version française](../) · [Support](../support/)
 
-Drum Scores is an app for writing, playing, and sharing drum scores. It is designed to work
-without an account and collects nothing without your explicit consent.
+Drum Scores is an app for writing and playing drum scores. It is designed to work without an account and
+collects nothing without your explicit consent.
 
 ## In short
 
 - No account to create, no ads, no tracking, no third-party analytics.
 - Your scores stay on your device and in **your** iCloud. Sync is on by default and can be turned
   off in the app settings.
-- Purchases go through the App Store: we never see your name or payment method.
-- Nothing is sent to the developer without your consent: sending your handwriting samples is optional, off by default, and can be withdrawn at any time.
+- This version offers no purchases.
+- Nothing is sent to the developer unless you act: only a recognition error report that you send reaches us.
 
 ## Your scores
 
@@ -29,68 +29,57 @@ stay on your device. The developer has no access to your scores.
 If the device switches to a different iCloud account, nothing is sent to that account and nothing
 is received from it until you choose what to do with your scores.
 
-If you share a score with other people, it goes through Apple's iCloud sharing: the people you
-invite see the score, your iCloud account name as Apple shows it, and who added which notes. You
-can stop sharing at any time.
-
-## Photos, camera, and files
-
-Importing a score uses the photo, scan, or file you choose. The image is analyzed on your device
-and is not sent anywhere.
-
 ## Your handwriting
 
-Handwriting recognition runs on your device. Calibration keeps samples of your strokes on this
-device and derives from them shapes and settings adapted to your hand. If iCloud sync is on, those
-shapes and settings follow your private iCloud to your other devices; the samples stay on the device.
+Handwriting recognition runs on your device, with the same settings for everyone: the app learns nothing
+from your handwriting and keeps no collection of it. The strokes of what you have just written stay in
+memory so that you can report an error; closing the score or the app forgets them. Strokes the app could
+not read are saved with your score.
 
-**Optional sending to the developer.** In Settings › My handwriting, you can choose to share your
-samples to improve handwriting recognition. This setting is off until you turn it on, after an alert
-that details what is sent. Once on, the app sends new samples when it launches and each time you come
-back to it, through iCloud, in the app's public database: only the account that sent them and the
-developer can read them.
+**Reporting a recognition error.** From the menu of a handwritten note, you can send a report to the
+developer. Nothing leaves until you tap "Send", and a send that fails is not retried later behind your back.
 
-- **What is sent**: the points of each stroke (position, pressure, time elapsed since the start of the
-  sample), the requested figure, the day of writing, the chosen notation convention, and the shapes and
-  settings learned on the device.
-- **What is not sent**: no name, nickname, device name, email address, precise time or score.
-- **What iCloud adds**: an account identifier specific to the app, which gives neither your name nor your
-  email address, and the creation dates of the records. The developer can use it to group the
-  submissions of one account, never to identify you.
-- **What it is for**: only improving handwriting recognition in the app. This data is not sold, not
-  shared with third parties and not used to track you.
+- **What is sent**: the strokes of that figure and nothing else (positions, pressure, elapsed time), the
+  staff line spacing, the figure the app read, the one you intended, the time signature of the measure, the
+  notation convention, the app and recognition profile versions, a random identifier for this report, and
+  your comment if you write one.
+- **What is not sent**: not your score, its title or its file name, not your name, device name or email
+  address.
+- **What iCloud adds**: the report is stored in the app's CloudKit public database, where only the sending
+  account and the developer can read it. CloudKit attaches to every record an account identifier specific
+  to the app, which gives neither your name nor your email address, and creation and modification dates.
+  You therefore need to be signed in to iCloud to send.
+- **What it is for**: only fixing and checking handwriting recognition. This data is not sold, not shared
+  with third parties and not used to track you. To have a report deleted, write to the address below.
 
-You can withdraw your consent at any time in the same setting: the samples already sent are then
-removed (a withdrawal that was interrupted, offline or under another iCloud account resumes as soon as
-possible). "Reset" does the same. If you delete the app without withdrawing your consent, open it once
-after reinstalling: the removal happens at launch. If the device's iCloud account changes, sending stops
-and must be turned on again with the new account.
+**Previous versions.** They offered a calibration and, with consent, sending handwriting samples. That
+collection is gone: nothing more is sent, even if you had agreed. To have samples you already sent deleted,
+write to the address below. What calibration saved on your device or in your private iCloud stays there and
+is not sent.
 
-You can also export a file with your samples and learned shapes, with no name or device, and send it to
-whoever you like. Nothing is sent on its own.
+## Features not offered yet
 
-Test versions distributed before release offered, as an explicit choice, to send these samples to
-the developer. If you did so during a test, you can ask for their removal at the address below.
-
-## Purchases and subscription
-
-Drum Scores Pass (subscription or lifetime purchase) is sold by the App Store. Apple processes
-the payment; the app only receives proof that a purchase is currently valid, in order to unlock
-the matching features. You manage and cancel your subscription in your Apple Account settings.
+This version cannot import a photo or a file, export or share a score, or sell you anything. This page will
+be completed before these features arrive.
 
 ## Diagnostics
 
 Crash and slowness reports provided by iOS stay in the app, on your device. They are shared only
 if you choose to share a report.
 
+**Test versions (TestFlight).** Apple sends the developer your feedback, crashes and the number of times you
+use the app, under [TestFlight's own rules](https://www.apple.com/legal/privacy/data/en/test-flight/). The
+app's log also keeps, on your device, the strokes it could not read.
+
 ## Children
 
-The app collects nothing without consent, whatever the age of the person using it. Sending handwriting samples is optional and off by default: a parent can leave it off.
+The app sends nothing to the developer on its own, whatever the age of the person using it. A report
+requires tapping "Send" after reading what will be sent.
 
 ## Your rights
 
-You can delete your scores in the app, remove the samples you sent by withdrawing your sharing consent, and delete your iCloud data in your device's iCloud settings. For
-any question, write to
+You can delete your scores in the app, ask for a report or past samples to be deleted, and delete your
+iCloud data in your device's iCloud settings. For any question, write to
 [mbaruch@me.com](mailto:mbaruch@me.com).
 
 ## Changes
