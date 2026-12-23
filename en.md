@@ -6,7 +6,7 @@ permalink: /en/
 
 # Drum Scores Privacy Policy
 
-*Last updated: December 22, 2026.* · [Version française](../) · [Support](../support/)
+*Last updated: December 23, 2026.* · [Version française](../) · [Support](../support/)
 
 Drum Scores is an app for writing and playing drum scores. It is designed to work without an account and
 collects nothing without your explicit consent.
@@ -17,7 +17,7 @@ collects nothing without your explicit consent.
 - Your scores stay on your device and in **your** iCloud. Sync is on by default and can be turned
   off in the app settings.
 - This version offers no purchases.
-- Nothing is sent to the developer unless you act: only a recognition error report that you send reaches us.
+- Nothing is sent to the developer unless you act: only a recognition error report or, in test versions, your guided path attempts reach us, and only when you send them.
 
 ## Your scores
 
@@ -52,6 +52,22 @@ developer. Nothing leaves until you tap "Send", and a send that fails is not ret
 - **What it is for**: only fixing and checking handwriting recognition. This data is not sold, not shared
   with third parties and not used to track you. To have a report deleted, write to the address below.
 
+**Sending your guided path attempts (TestFlight test versions).** The guided path asks you to copy set measures. Your
+attempts stay on the device. At the end, you can choose to send them to the developer if you are 15 or older. Nothing
+leaves until you have agreed and tapped "Send".
+
+- **What is sent**: the strokes of the session, including restarted or skipped sheets (positions, pressure, writing
+  rhythm), the measures asked for, what the app read, the reading time, your writing hand, the tool (Pencil or finger), the
+  app version, and a random code that replaces your nickname.
+- **What is not sent**: not your nickname, your name, an email address, the device name, the time of writing or your scores.
+- **What iCloud adds**: as for a report, an account identifier specific to the app and the sending dates. Only the sending
+  account and the developer can read it.
+- **What it is for**: only measuring, fixing and training Drum Scores' handwriting recognition. This data is not sold, not
+  shared with third parties and not used to track you.
+- **Withdrawing your consent**: "Withdraw my sent attempts", at the start or end of the guided path, deletes from iCloud all
+  the attempts sent with your account. The developer then deletes any copies. Recognition that has already been trained
+  cannot forget them, but later versions are prepared without them.
+
 **Previous versions.** They offered a calibration and, with consent, sending handwriting samples. That
 collection is gone: nothing more is sent, even if you had agreed. To have samples you already sent deleted,
 write to the address below. What calibration saved on your device or in your private iCloud stays there and
@@ -74,7 +90,8 @@ app's log also keeps, on your device, the strokes it could not read.
 ## Children
 
 The app sends nothing to the developer on its own, whatever the age of the person using it. A report
-requires tapping "Send" after reading what will be sent.
+requires tapping "Send" after reading what will be sent. Sending guided path attempts is reserved for people
+aged 15 and over.
 
 ## Your rights
 

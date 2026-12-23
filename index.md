@@ -5,7 +5,7 @@ lang: fr
 
 # Politique de confidentialité de Drum Scores
 
-*Dernière mise à jour : 22 décembre 2026.* · [English version](en/) · [Assistance](assistance/)
+*Dernière mise à jour : 23 décembre 2026.* · [English version](en/) · [Assistance](assistance/)
 
 Drum Scores est une app pour écrire et écouter des partitions de batterie. Elle est conçue pour fonctionner
 sans compte et ne collecte rien sans votre accord explicite.
@@ -16,7 +16,7 @@ sans compte et ne collecte rien sans votre accord explicite.
 - Vos partitions restent sur votre appareil et dans **votre** iCloud, dont la synchronisation est
   activée par défaut et se coupe dans les réglages de l'app.
 - Cette version ne propose aucun achat.
-- Rien n'est envoyé au développeur sans un geste de votre part : seul un signalement d'erreur de reconnaissance, envoyé par vous, lui parvient.
+- Rien n'est envoyé au développeur sans un geste de votre part : seuls un signalement d'erreur de reconnaissance ou, dans les versions d'essai, vos essais du parcours guidé, envoyés par vous, lui parviennent.
 
 ## Vos partitions
 
@@ -54,6 +54,23 @@ envoyer un signalement au développeur. Rien ne part avant que vous touchiez « 
   sont ni vendues, ni partagées avec des tiers, ni utilisées pour vous suivre. Pour demander la
   suppression d'un signalement, écrivez à l'adresse ci-dessous.
 
+**Envoyer ses essais du parcours guidé (versions d'essai TestFlight).** Le parcours guidé fait recopier des mesures
+imposées. Vos essais restent sur l'appareil. À la fin, vous pouvez choisir de les envoyer au développeur, si vous avez
+15 ans ou plus. Rien ne part avant que vous ayez donné votre accord et touché « Envoyer ».
+
+- **Ce qui part** : les tracés de la séance, aussi ceux des fiches recommencées ou passées (positions, pression, rythme
+  d'écriture), les mesures demandées, ce que l'app a lu, le temps de lecture, votre main d'écriture, l'outil (Pencil ou
+  doigt), la version de l'app, et un code tiré au hasard qui remplace votre pseudo.
+- **Ce qui ne part pas** : ni votre pseudo, ni votre nom, ni une adresse e-mail, ni le nom de l'appareil, ni l'heure
+  d'écriture, ni vos partitions.
+- **Ce qu'iCloud ajoute** : comme pour un signalement, un identifiant de compte propre à l'app et les dates d'envoi. Seuls
+  le compte qui envoie et le développeur peuvent lire l'envoi.
+- **À quoi ça sert** : uniquement à mesurer, corriger et entraîner la reconnaissance de l'écriture de Drum Scores. Ces
+  données ne sont ni vendues, ni partagées avec des tiers, ni utilisées pour vous suivre.
+- **Retirer votre accord** : « Retirer mes essais envoyés », au début ou à la fin du parcours guidé, efface d'iCloud tous
+  les essais envoyés avec votre compte. Le développeur efface ensuite ses copies. Une reconnaissance déjà entraînée ne peut
+  pas les oublier, mais les suivantes sont préparées sans eux.
+
 **Versions précédentes.** Elles proposaient une calibration et, sur accord, l'envoi d'exemples
 d'écriture. Cette collecte est supprimée : plus rien n'est envoyé, même si vous aviez donné votre accord.
 Pour faire supprimer des exemples déjà envoyés, écrivez à l'adresse ci-dessous. Ce que la calibration
@@ -76,7 +93,8 @@ Le journal de l'app garde aussi, sur votre appareil, les tracés qu'elle n'a pas
 ## Enfants
 
 L'app n'envoie rien au développeur d'elle-même, quel que soit l'âge de la personne qui l'utilise. Un
-signalement demande de toucher « Envoyer » après lecture de ce qui part.
+signalement demande de toucher « Envoyer » après lecture de ce qui part. L'envoi des essais du parcours guidé est
+réservé aux personnes de 15 ans et plus.
 
 ## Vos droits
 
