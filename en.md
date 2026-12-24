@@ -6,7 +6,7 @@ permalink: /en/
 
 # Drum Scores Privacy Policy
 
-*Last updated: December 23, 2026.* · [Version française](../) · [Support](../support/)
+*Last updated: December 24, 2026.* · [Version française](../) · [Support](../support/)
 
 Drum Scores is an app for writing and playing drum scores. It is designed to work without an account and
 collects nothing without your explicit consent.
@@ -17,7 +17,7 @@ collects nothing without your explicit consent.
 - Your scores stay on your device and in **your** iCloud. Sync is on by default and can be turned
   off in the app settings.
 - This version offers no purchases.
-- Nothing is sent to the developer unless you act: only a recognition error report or, in test versions, your guided path attempts reach us, and only when you send them.
+- Nothing is sent to the developer unless you act: only a recognition error report or, in test versions, your guided path attempts reach us, and only when you send them. You can choose to have later attempts sent automatically; this is off by default.
 
 ## Your scores
 
@@ -54,7 +54,10 @@ developer. Nothing leaves until you tap "Send", and a send that fails is not ret
 
 **Sending your guided path attempts (TestFlight test versions).** The guided path asks you to copy set measures. Your
 attempts stay on the device. At the end, you can choose to send them to the developer if you are 15 or older. Nothing
-leaves until you have agreed and tapped "Send".
+leaves until you have agreed and tapped "Send". Sessions kept on the device can be sent together with "Send all": each person then gives their own
+consent, without which their sessions stay on the device. After a send, you can also choose to have your next
+paths sent automatically when you finish them. This is off by default, and specific to each person and to this device. You can stop
+it at the start of the guided path, and it stops when you withdraw your attempts.
 
 - **What is sent**: the strokes of the session, including restarted or skipped sheets (positions, pressure, writing
   rhythm), the measures asked for, what the app read, the reading time, your writing hand, the tool (Pencil or finger), the
@@ -89,7 +92,8 @@ app's log also keeps, on your device, the strokes it could not read.
 
 ## Children
 
-The app sends nothing to the developer on its own, whatever the age of the person using it. A report
+The app sends nothing to the developer on its own, except the guided paths of a person aged 15 or over who has
+chosen automatic sending. A report
 requires tapping "Send" after reading what will be sent. Sending guided path attempts is reserved for people
 aged 15 and over.
 

@@ -5,7 +5,7 @@ lang: fr
 
 # Politique de confidentialité de Drum Scores
 
-*Dernière mise à jour : 23 décembre 2026.* · [English version](en/) · [Assistance](assistance/)
+*Dernière mise à jour : 24 décembre 2026.* · [English version](en/) · [Assistance](assistance/)
 
 Drum Scores est une app pour écrire et écouter des partitions de batterie. Elle est conçue pour fonctionner
 sans compte et ne collecte rien sans votre accord explicite.
@@ -16,7 +16,7 @@ sans compte et ne collecte rien sans votre accord explicite.
 - Vos partitions restent sur votre appareil et dans **votre** iCloud, dont la synchronisation est
   activée par défaut et se coupe dans les réglages de l'app.
 - Cette version ne propose aucun achat.
-- Rien n'est envoyé au développeur sans un geste de votre part : seuls un signalement d'erreur de reconnaissance ou, dans les versions d'essai, vos essais du parcours guidé, envoyés par vous, lui parviennent.
+- Rien n'est envoyé au développeur sans un geste de votre part : seuls un signalement d'erreur de reconnaissance ou, dans les versions d'essai, vos essais du parcours guidé, envoyés par vous, lui parviennent. Vous pouvez choisir que ces essais partent ensuite automatiquement ; c'est éteint au départ.
 
 ## Vos partitions
 
@@ -56,7 +56,11 @@ envoyer un signalement au développeur. Rien ne part avant que vous touchiez « 
 
 **Envoyer ses essais du parcours guidé (versions d'essai TestFlight).** Le parcours guidé fait recopier des mesures
 imposées. Vos essais restent sur l'appareil. À la fin, vous pouvez choisir de les envoyer au développeur, si vous avez
-15 ans ou plus. Rien ne part avant que vous ayez donné votre accord et touché « Envoyer ».
+15 ans ou plus. Rien ne part avant que vous ayez donné votre accord et touché « Envoyer ». Des séances gardées sur
+l'appareil peuvent partir ensemble avec « Tout envoyer » : chaque personne donne alors son propre accord, sans lequel ses séances ne
+partent pas. Après un envoi, vous pouvez aussi choisir que vos prochains parcours partent automatiquement à la fin. Ce choix est
+éteint au départ, propre à chaque personne et à cet appareil. Il s'arrête au début du parcours guidé, ou quand vous retirez vos
+essais.
 
 - **Ce qui part** : les tracés de la séance, aussi ceux des fiches recommencées ou passées (positions, pression, rythme
   d'écriture), les mesures demandées, ce que l'app a lu, le temps de lecture, votre main d'écriture, l'outil (Pencil ou
@@ -92,7 +96,8 @@ Le journal de l'app garde aussi, sur votre appareil, les tracés qu'elle n'a pas
 
 ## Enfants
 
-L'app n'envoie rien au développeur d'elle-même, quel que soit l'âge de la personne qui l'utilise. Un
+L'app n'envoie rien au développeur d'elle-même, sauf les parcours guidés d'une personne de 15 ans ou plus qui a
+choisi l'envoi automatique. Un
 signalement demande de toucher « Envoyer » après lecture de ce qui part. L'envoi des essais du parcours guidé est
 réservé aux personnes de 15 ans et plus.
 
