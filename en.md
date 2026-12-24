@@ -65,8 +65,9 @@ it at the start of the guided path, and it stops when you withdraw your attempts
 - **What is not sent**: not your nickname, your name, an email address, the device name, the time of writing or your scores.
 - **What iCloud adds**: as for a report, an account identifier specific to the app and the sending dates. Only the sending
   account and the developer can read it.
-- **What it is for**: only measuring, fixing and training Drum Scores' handwriting recognition. This data is not sold, not
-  shared with third parties and not used to track you.
+- **What it is for**: only measuring, fixing and training Drum Scores' handwriting recognition. To analyse reading errors,
+  the developer may have these attempts processed by Claude, an artificial intelligence service from the company Anthropic,
+  without your nickname or your name. This data is not sold and not used to track you.
 - **Withdrawing your consent**: "Withdraw my sent attempts", at the start or end of the guided path, deletes from iCloud all
   the attempts sent with your account. The developer then deletes any copies. Recognition that has already been trained
   cannot forget them, but later versions are prepared without them.

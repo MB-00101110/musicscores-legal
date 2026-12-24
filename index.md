@@ -69,8 +69,10 @@ essais.
   d'écriture, ni vos partitions.
 - **Ce qu'iCloud ajoute** : comme pour un signalement, un identifiant de compte propre à l'app et les dates d'envoi. Seuls
   le compte qui envoie et le développeur peuvent lire l'envoi.
-- **À quoi ça sert** : uniquement à mesurer, corriger et entraîner la reconnaissance de l'écriture de Drum Scores. Ces
-  données ne sont ni vendues, ni partagées avec des tiers, ni utilisées pour vous suivre.
+- **À quoi ça sert** : uniquement à mesurer, corriger et entraîner la reconnaissance de l'écriture de Drum Scores. Pour
+  analyser les erreurs de lecture, le développeur peut faire traiter ces essais par Claude, un service d'intelligence
+  artificielle de la société Anthropic, sans votre pseudo ni votre nom. Ces données ne sont ni vendues, ni utilisées pour
+  vous suivre.
 - **Retirer votre accord** : « Retirer mes essais envoyés », au début ou à la fin du parcours guidé, efface d'iCloud tous
   les essais envoyés avec votre compte. Le développeur efface ensuite ses copies. Une reconnaissance déjà entraînée ne peut
   pas les oublier, mais les suivantes sont préparées sans eux.
