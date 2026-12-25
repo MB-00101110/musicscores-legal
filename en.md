@@ -6,7 +6,7 @@ permalink: /en/
 
 # Drum Scores Privacy Policy
 
-*Last updated: December 24, 2026.* · [Version française](../) · [Support](../support/)
+*Last updated: December 25, 2026.* · [Version française](../) · [Support](../support/)
 
 Drum Scores is an app for writing and playing drum scores. It is designed to work without an account and
 collects nothing without your explicit consent.
@@ -97,6 +97,11 @@ The app sends nothing to the developer on its own, except the guided paths of a 
 chosen automatic sending. A report
 requires tapping "Send" after reading what will be sent. Sending guided path attempts is reserved for people
 aged 15 and over.
+
+## Who is responsible for your data
+
+Michael Baruch, the developer of Drum Scores, decides how the data described on this page is used. To contact
+the developer: the email address given in "Your rights".
 
 ## Your rights
 

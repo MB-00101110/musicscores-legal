@@ -5,7 +5,7 @@ lang: fr
 
 # Politique de confidentialité de Drum Scores
 
-*Dernière mise à jour : 24 décembre 2026.* · [English version](en/) · [Assistance](assistance/)
+*Dernière mise à jour : 25 décembre 2026.* · [English version](en/) · [Assistance](assistance/)
 
 Drum Scores est une app pour écrire et écouter des partitions de batterie. Elle est conçue pour fonctionner
 sans compte et ne collecte rien sans votre accord explicite.
@@ -102,6 +102,11 @@ L'app n'envoie rien au développeur d'elle-même, sauf les parcours guidés d'un
 choisi l'envoi automatique. Un
 signalement demande de toucher « Envoyer » après lecture de ce qui part. L'envoi des essais du parcours guidé est
 réservé aux personnes de 15 ans et plus.
+
+## Qui est responsable de vos données
+
+Michael Baruch, développeur de Drum Scores, décide de l'usage des données décrites sur cette page. Contact :
+l'adresse e-mail donnée dans « Vos droits ».
 
 ## Vos droits
 
